@@ -1,4 +1,4 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: b0c62cbe5bbaebf5762ce4f779fdad5f8619a71feed48b9d836f1747faf4b3ad -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 6d36d4c75096096c1680c6afffb916098844dc20f939aed016ea76e5cd85b0fd -->
 
 # template-reactnative-nativewind
 

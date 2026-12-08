@@ -2,6 +2,6 @@
 
 # template-reactnative-nativewind
 
-Retained React Native and NativeWind starter source lives in `app/`. This repository is outside the maintained cookbook, CI and deployment fleet; it does not claim the maintained recipe's mandatory test contract.
+Retained React Native and NativeWind starter source lives in `app/`. This repository has no active CI or deployment workflow.
 
 The starter's `reset-project` command remains referenced by its welcome screen and is retained with that source. Its Bun version declaration remains legacy metadata rather than a newly validated SDK contract.
